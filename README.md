@@ -4,7 +4,7 @@
 
 </div>
 
-Sistem Point of Sale (kasir) berbasis Progressive Web App untuk warung makan, dengan rencana fitur prediksi kebutuhan porsi harian. Dikembangkan sebagai bagian dari tugas akhir/skripsi.
+Sistem Point of Sale (kasir) berbasis Progressive Web App untuk warung makan, dengan rencana fitur prediksi kebutuhan porsi harian.
 
 > **Status:** 🚧 Dalam pengembangan. Tahap 1 dan 2 selesai (kasir, antrian, penyimpanan lokal, riwayat). Berikutnya: Tahap 3 (PWA).
 
